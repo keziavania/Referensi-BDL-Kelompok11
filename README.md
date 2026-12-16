@@ -45,3 +45,14 @@ Setiap rekaman dokumen memiliki skema JSON identik pada kedua basis data:
   "abstract": "A fully differential calculation in perturbative quantum chromodynamics...",
   "embedding": [0.0142, -0.0389, "... (384 dimensi float32)"]
 }
+```
+
+### Mengunduh Dataset Penuh
+
+Karena ukuran file mentah `arxiv-metadata-oai-snapshot.json` mencapai **5,40 GiB** (`5.799.438.572` byte), dataset penuh dikemas dalam format `.gz` melalui **GitHub Release (`dataset-v1`)** dan diabaikan dari pelacakan Git langsung. Untuk mengunduh dan mengekstraknya ke folder `data/` secara otomatis beserta verifikasi SHA-256, jalankan:
+
+```bash
+python scripts/download_dataset.py
+```
+
+Lihat [data/README.md](data/README.md) untuk opsi penyimpanan di drive alternatif (`--output-dir`), penggunaan arsip lokal (`--local-archive`), serta detail checksum.
