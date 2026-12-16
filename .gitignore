@@ -1,0 +1,7 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+data/*.jsonl
+data/*.parquet
+data/dataset_100k.*
