@@ -1,0 +1,7 @@
+ravendb>=7.0.0
+python-arango>=8.0.0
+numpy
+pandas
+matplotlib
+sentence-transformers
+tqdm
